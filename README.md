@@ -24,3 +24,7 @@ MomentClip AI automatically finds and cuts the best moments from your videos.
 ## About the code
 
 The code for MomentClip AI is private and is not included in this repository.
+
+
+Developed by Muhammad Arshaad
+Email: marshaad810@gmail.com
